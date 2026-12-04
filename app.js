@@ -15,6 +15,7 @@
   const LANG = {
     JavaScript: "#f1e05a", TypeScript: "#3178c6", Python: "#3572A5", C: "#8a8a8a", Swift: "#F05138",
     CSS: "#663399", Rust: "#dea584", Java: "#b07219", Go: "#00ADD8", Svelte: "#ff3e00", PHP: "#4F5D95",
+    Assembly: "#6E4C13", Shell: "#89e051",
   };
   const fmtStars = (n) => (n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1) + "k" : String(n));
   const ago = (iso) => {

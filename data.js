@@ -81,6 +81,12 @@ window.SITE = {
         "The C64 is where it started for me, and in 2026 it's back on the desk. These days it's wired to a TeensyROM, talks TCP, and chats with LLMs.",
       repos: [
         {
+          name: "q4k",
+          lang: "Assembly",
+          desc: "Quest for the King: the C64 roguelike I wanted to write when I was 12. A seeded open world, people to question, a dragon to banish. Built carefully with AI assistance.",
+          tags: ["roguelike", "rpg", "cc65"],
+        },
+        {
           name: "petty", image: "assets/og/petty.png",
           lang: "JavaScript",
           stars: 1,
@@ -95,9 +101,9 @@ window.SITE = {
           desc: "SkinnyAI 64: a chat client for Ollama and OpenAI-compatible servers, running on a real C64 over a SwiftLink network modem.",
         },
         {
-          name: "teensyrom-vdrive", image: "assets/og/teensyrom-vdrive.jpg",
+          name: "teensyrom-tdrive", image: "assets/og/teensyrom-tdrive.jpg",
           lang: "Python",
-          desc: "Turns a TeensyROM+'s SD card and USB stick into virtual IEC disk drives (.d64 / .d71 / .d81) with a patched KERNAL. No extra cable needed.",
+          desc: "TDrive: TeensyROM+ firmware and a patched KERNAL that turn its SD card and USB stick into virtual IEC drives (.d64 / .d71 / .d81). No extra cable, and real drives still work.",
           tags: ["kernal", "iec", "1541"],
         },
         {
@@ -121,6 +127,12 @@ window.SITE = {
           name: "petskey-remote", image: "assets/og/petskey-remote.png",
           lang: "Python",
           desc: "Ever wanted to use your Commodore 64 or 128 as a keyboard for a Raspberry Pi? No? Well, indulge me anyway.",
+        },
+        {
+          name: "c64-cloud-toolchain",
+          lang: "Shell",
+          desc: "cc65 and VICE for building and testing C64 programs where there is no screen: a GitHub Actions runner, a Claude Code cloud session, a container. One script, one cached Action.",
+          tags: ["cc65", "vice", "github-actions"],
         },
         {
           name: "petty-d418", image: "assets/og/petty-d418.jpg",
