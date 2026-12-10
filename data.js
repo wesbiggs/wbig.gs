@@ -81,7 +81,7 @@ window.SITE = {
         "The C64 is where it started for me, and in 2026 it's back on the desk. These days it's wired to a TeensyROM, talks TCP, and chats with LLMs.",
       repos: [
         {
-          name: "q4k",
+          name: "q4k", image: "assets/og/q4k.png",
           lang: "Assembly",
           desc: "Quest for the King: the C64 roguelike I wanted to write when I was 12. A seeded open world, people to question, a dragon to banish. Built carefully with AI assistance.",
           tags: ["roguelike", "rpg", "cc65"],
