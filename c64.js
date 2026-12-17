@@ -20,7 +20,7 @@ window.C64 = (() => {
     [33, '  "WBIG.GS"          PRG'],
     [664, "BLOCKS FREE."],
   ];
-  const BANNER = ["", "  **** WBIG.GS 64 PORTAL BASIC V2 ****", "", " 64K RAM SYSTEM  38911 IDEAS FREE", ""];
+  const BANNER = ["", "  **** WBIG.GS 64 PORTAL BASIC V2 ****", "", " 64K RAM SYSTEM  59918 BASIC BYTES FREE", ""];
   const LOADER = new Map([[10, "SYS2061"]]);
 
   class BErr extends Error {}

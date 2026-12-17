@@ -37,8 +37,8 @@ window.SITE = {
     },
     {
       id: "dweb",
-      portal: "The open social web",
-      title: "Decentralized everything",
+      portal: "The way the web was meant to be",
+      title: "Decentralize all the things",
       blurb:
         "Your social graph should belong to you. Content should be addressable by what it is, not where it lives. These are the small tools I build around those ideas.",
       repos: [
@@ -76,14 +76,14 @@ window.SITE = {
     {
       id: "c64",
       portal: "8-bit & beyond",
-      title: "Commodore 64",
+      title: "Commodore 64 (will never die)",
       blurb:
-        "The C64 is where it started for me, and in 2026 it's back on the desk. These days it's wired to a TeensyROM, talks TCP, and chats with LLMs.",
+      "Retro is the new now. I've gone back to my C64 roots and built some fun projects that use the TeensyROM+ cartridge, internet connectivity, LLMs, and more.",
       repos: [
         {
           name: "q4k", image: "assets/og/q4k.png",
-          lang: "Assembly",
-          desc: "Quest for the King: the C64 roguelike I wanted to write when I was 12. A seeded open world, people to question, a dragon to banish. Built carefully with AI assistance.",
+          lang: "Assembly/C",
+          desc: "Quest for the King is the C64 RPG/roguelike I dreamed about writing when I was 12. A seeded open world, memorable NPCs, a dragon to banish, the usual.",
           tags: ["roguelike", "rpg", "cc65"],
         },
         {
@@ -91,7 +91,7 @@ window.SITE = {
           lang: "JavaScript",
           stars: 1,
           crossover: "AI",
-          desc: "A Commodore 64 terminal for Claude Code (or anything else). A headless xterm on the Mac sends screen-code diffs to a 1.2 KB 6502 client.",
+          desc: "PETTY is a C64/128 screen-code diff terminal, useful for Claude Code and much more. 40-, 53-, or 80-column display, or go full hi-res with remote sprites and graphics.",
           tags: ["6502", "petscii", "cc65"],
         },
         {
@@ -108,30 +108,36 @@ window.SITE = {
         },
         {
           name: "vic2orious", image: "assets/og/vic2orious.png",
-          lang: "Python",
-          desc: "Formats, tools and libraries for getting the most out of the C64's VIC-II chip.",
+          lang: "JS/Python/Assembly",
+          desc: "Formats, tools and libraries for getting the most out of the C64's VIC-II chip, with a web-based image converter.",
           tags: ["vic-ii", "graphics"],
         },
+	{
+	  name: "c64-vdcstash",
+	  lang: "Assembly",
+	  desc: "A library and demo code for using the Commodore 128's VDC chip's 16 (or 64 for the 128DCR) KB video memory as a cache while in 64 mode.",
+	  tags: ["c128"],
+	},
         {
           name: "teensyrom-snoop", image: "assets/og/teensyrom-snoop.png",
-          lang: "Python",
+          lang: "C/Python",
           desc: "A TeensyROM firmware patch that captures SID register writes and streams them over TCP, so a remote listener can rebuild the sound.",
           tags: ["sid", "audio"],
         },
         {
           name: "teensyrom-rcp", image: "assets/og/teensyrom-rcp.jpg",
           lang: "Python",
-          desc: "Command-line tools for reading and writing a TeensyROM+'s SD card and USB drive and controlling the C64 over TCP.",
+          desc: "Lightweight CLI tools for reading and writing a TeensyROM+'s SD card and USB drive and controlling the C64 over TCP.",
         },
         {
           name: "petskey-remote", image: "assets/og/petskey-remote.png",
-          lang: "Python",
-          desc: "Ever wanted to use your Commodore 64 or 128 as a keyboard for a Raspberry Pi? No? Well, indulge me anyway.",
+          lang: "Assembly/Python",
+          desc: "Use your Commodore 64 or 128 as a keyboard for a modern computer. You know you want to.",
         },
         {
           name: "c64-cloud-toolchain",
           lang: "Shell",
-          desc: "cc65 and VICE for building and testing C64 programs where there is no screen: a GitHub Actions runner, a Claude Code cloud session, a container. One script, one cached Action.",
+          desc: "Preconfigured cc65 and VICE for building and testing C64 programs where there is no screen: a GitHub Actions runner, a Claude Code cloud session, a container. One script, one cached Action.",
           tags: ["cc65", "vice", "github-actions"],
         },
         {
@@ -213,15 +219,15 @@ window.SITE = {
   // Personal CHANGELOG: storage media evolve as the years go by.
   // media: floppy525 | floppy35 | hdd | cloud | chain | neural
   changelog: [
-    { year: "1985", media: "floppy525", label: "FIRST BUILD", text: "Started breaking builds. Haven't stopped since.", color: "#f4efe0" },
-    { year: "1992", media: "floppy525", label: "USC", text: "B.S. in Computer Science: learned the rules properly so I could break them on purpose.", color: "#ffe066" },
-    { year: "1996", media: "floppy35", label: "THE EARLY WEB", text: "The LA Times, Lot 11 Studios, DreamMedia/USWeb. We used blink tags, and we weren't sorry.", color: "#9ae29b" },
+    { year: "1985", media: "floppy525", label: "8 BITS OF GLORY", text: "I wanted a robot. My parents got me a C64.", color: "#f4efe0" },
+    { year: "1992", media: "floppy525", label: "USC", text: "B.S. in Computer Science and editor-in-chief of the Daily Trojan.", color: "#ffe066" },
+    { year: "1996", media: "floppy35", label: "THE EARLY WEB", text: "The LA Times, Lot 11 Studios, DreamMedia/USWeb.", color: "#9ae29b" },
     { year: "2001", media: "floppy35", label: "PROFESSOR-ISH", text: "Taught Intro to Online Publishing at USC Annenberg, back when \"online\" still needed explaining.", color: "#d4b8ff" },
-    { year: "2002", media: "hdd", label: "MOBILE MEDIA", text: "Moviso: storefronts for mobile operators before \"app store\" was a phrase. Came away with a patent.", color: "#ffb38a" },
-    { year: "2008", media: "hdd", label: "ADFONIC", text: "Co-founded one of the first mobile programmatic ad platforms. Lots of bids, lots of milliseconds.", color: "#ff8a9a" },
-    { year: "2015", media: "cloud", label: "POPWALLET", text: "Founded it: coupons, loyalty cards and tickets in Apple Wallet & Google Pay. Acquired by Snap in 2021.", color: "#ffe066" },
-    { year: "2022", media: "chain", label: "PROJECT LIBERTY", text: "Chief Architect on DSNP and the Frequency blockchain. Your social graph should be yours.", color: "#6ee7d8" },
-    { year: "2026", media: "neural", label: "NOW", text: "CTO at Zenivize, linking wallet promotions to loyalty programs. Off the clock: LLMs on my desk, and a 1982 computer that chats with them.", color: "#a0f0ff", link: "https://zenivize.com" },
+    { year: "2002", media: "hdd", label: "MOBILE MEDIA", text: "Moviso and InfoSpace Mobile: storefronts for mobile operators before there was an app for that.", color: "#ffb38a" },
+    { year: "2008", media: "hdd", label: "ADFONIC", text: "Founded one of the first major mobile programmatic ad platforms, based in London.", color: "#ff8a9a" },
+    { year: "2015", media: "cloud", label: "POPWALLET", text: "Founded a startup putting coupons, loyalty cards and more in Apple Wallet & Google Pay. Acquired by Snap in 2021.", color: "#ffe066" },
+    { year: "2022", media: "chain", label: "PROJECT LIBERTY", text: "Chief Architect, working on DSNP and the Frequency blockchain. Your social graph should be yours.", color: "#6ee7d8" },
+    { year: "2026", media: "neural", label: "NOW", text: "CTO at Zenivize, linking wallet promotions to loyalty programs, powered by AI. Off the clock: LLMs on my desk, and a 1982 computer that chats with them.", color: "#a0f0ff", link: "https://zenivize.com" },
   ],
 };
 
